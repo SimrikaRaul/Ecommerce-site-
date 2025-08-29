@@ -27,8 +27,8 @@ A modern, full-featured ecommerce web application built with Django. This projec
 
 ```bash
 # Clone the project
-https://github.com/sijalneupane/Ecommerce_5thsem_khalti.git
-cd Ecommerce_5thsem_khalti
+https://github.com/SimrikaRaul/Ecommerce-site-
+cd Ecommerce-site
 ```
 
 ### 2. Create and Activate a Virtual Environment
@@ -103,17 +103,6 @@ Visit [http://127.0.0.1:8000/store/admin/](http://127.0.0.1:8000/store/admin/) t
 
 - Visit `/store/admin/` to manage products, categories, orders, and users.
 
-## Screenshots
-
-### Customer View
-![Home Page](image-1.png)
-![Product Details Page](image-2.png)
-![Cart Details](image-3.png)
-![Payment details form](image-4.png)
-
-### Admin View
-![Product List](image-5.png)
-![Add Product](image-6.png)
 
 ## License
 
@@ -121,4 +110,4 @@ This project is for educational/demo purposes only.
 
 ---
 
-**Developed with Django, Bootstrap, and ❤️ by [Sijal Neupane]**
+**Developed with Django, Bootstrap, and ❤️ by [Simrika Raul]**
